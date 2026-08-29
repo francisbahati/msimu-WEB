@@ -74,12 +74,12 @@ export default function Cases() {
 
   return (
     <div className="page">
-      {/* ===== HERO ===== */}
+      {/* ===== HERO with left-fade effect ===== */}
       <div className="page-hero page-hero-fade-left">
-        <div id="cases-hero-img">
+        <div className="page-hero-bg">
           <img src="/bahati.png" alt="Team at work" />
+          <div className="page-hero-vignette"></div>
         </div>
-        <div className="page-hero-vignette"></div>
         <div className="page-hero-inner">
           <div className="ph-num">WORK / CASE STUDIES</div>
           <div className="label" data-reveal>

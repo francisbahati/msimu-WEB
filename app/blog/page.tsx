@@ -3,76 +3,76 @@
 import { useState } from 'react'
 import Link from 'next/link'
 
-// Inline blog data – Tanzania-focused, established 2022
+// Blog data – focused on Msimu IT's actual portfolio and Tanzanian market
 const blogData = [
   {
-    id: 'cloud-migration-tanzania',
-    category: 'Cloud Strategy',
-    title: 'Why Tanzanian Enterprises Are Getting Cloud Migration Wrong — and How to Fix It',
+    id: 'custom-software-business-growth',
+    category: 'Software Development',
+    title: 'Why Growing Businesses Need Custom Software Solutions',
     excerpt:
-      'Too many organisations migrate to the cloud chasing cost savings, only to discover their bills have tripled within a year. We examine the five most common architectural mistakes and the engineering principles that prevent them — drawn from real migrations across East Africa.',
-    author: 'Grace Mwakipesile · CTO',
-    date: '12 April 2022',
-    readTime: '8 min read',
+      'Many businesses still depend on manual processes and disconnected tools. Custom software helps organizations automate operations, improve efficiency, manage data better, and build systems that grow with their needs.',
+    author: 'Msimu IT Solutions',
+    date: 'August 2026',
+    readTime: '5 min read',
     img: '/bahati.png',
     featured: true,
   },
   {
-    id: 'cybersecurity-tanzania',
+    id: 'cybersecurity-small-businesses',
     category: 'Cybersecurity',
-    title: 'Building a Cybersecurity Culture in Tanzania’s Financial Sector',
+    title: 'Cybersecurity Best Practices Every Tanzanian Business Should Know',
     excerpt:
-      'With digital banking on the rise, financial institutions face increasing threats. We explore how Tanzanian banks can adopt zero‑trust architectures and foster a security‑first mindset across their organisations.',
-    author: 'David Mushi · Security Lead',
-    date: '28 March 2022',
+      'Businesses of all sizes face increasing digital threats. Learn practical ways to protect company data, secure systems, reduce risks, and build a stronger cybersecurity foundation.',
+    author: 'Msimu IT Solutions',
+    date: 'August 2026',
     readTime: '6 min read',
     img: '/bahati.png',
     featured: false,
   },
   {
-    id: 'data-analytics',
-    category: 'Data & Analytics',
-    title: 'Turning Data into Decisions: Analytics for East African SMEs',
+    id: 'school-management-systems',
+    category: 'Education Technology',
+    title: 'How Digital School Management Systems Improve Education Operations',
     excerpt:
-      'Small and medium enterprises are sitting on vast amounts of data but struggle to extract value. We share practical frameworks for implementing cost‑effective analytics that drive real business outcomes.',
-    author: 'Sarah Kapinga · Data Strategist',
-    date: '15 March 2022',
+      'Schools can simplify administration, student records, reporting, and communication by adopting reliable digital management systems designed for their daily operations.',
+    author: 'Msimu IT Solutions',
+    date: 'July 2026',
     readTime: '5 min read',
     img: '/bahati.png',
     featured: false,
   },
   {
-    id: 'digital-transformation',
-    category: 'Digital Transformation',
-    title: 'The Digital Maturity Curve: Where Does Your Organisation Stand?',
+    id: 'tourism-digital-transformation',
+    category: 'Tourism Technology',
+    title: 'Why Tourism Businesses in Tanzania Need a Strong Digital Presence',
     excerpt:
-      'Digital transformation isn’t about technology alone — it’s about people, processes, and culture. We break down the stages of digital maturity and how to accelerate your journey in the Tanzanian context.',
-    author: 'John Lema · Transformation Lead',
-    date: '2 March 2022',
-    readTime: '7 min read',
+      'From tour operators to hotels, digital platforms and SEO help tourism businesses reach more customers, increase visibility, and compete in the global market.',
+    author: 'Msimu IT Solutions',
+    date: 'July 2026',
+    readTime: '4 min read',
     img: '/bahati.png',
     featured: false,
   },
   {
-    id: 'agile-tanzania',
-    category: 'Agile & DevOps',
-    title: 'Agile Adoption in Tanzania: Lessons from the Trenches',
+    id: 'backup-disaster-recovery',
+    category: 'IT Infrastructure',
+    title: 'Backup and Disaster Recovery: Protecting Your Business Data',
     excerpt:
-      'Agile isn’t just for software teams. We share lessons from successful agile transformations across Tanzanian enterprises — from banking to logistics — and how to avoid common pitfalls.',
-    author: 'Martha Kija · Agile Coach',
-    date: '18 February 2022',
+      'Data loss can stop business operations. A proper backup and recovery strategy helps organizations protect important information and recover quickly from unexpected incidents.',
+    author: 'Msimu IT Solutions',
+    date: 'June 2026',
     readTime: '6 min read',
     img: '/bahati.png',
     featured: false,
   },
   {
-    id: 'future-of-work',
-    category: 'Future of Work',
-    title: 'The Future of Work in Tanzania: Hybrid, Distributed, and Digital',
+    id: 'digital-transformation-tanzania',
+    category: 'Digital Transformation',
+    title: 'Digital Transformation: Helping Tanzanian Businesses Work Smarter',
     excerpt:
-      'The pandemic accelerated remote work, but the future is hybrid. We explore how Tanzanian organisations can build resilient, distributed teams while maintaining culture and collaboration.',
-    author: 'Peter Mbise · People & Culture Lead',
-    date: '5 February 2022',
+      'Technology is changing how businesses operate. Learn how digital solutions, automation, and better systems can improve productivity and customer experience.',
+    author: 'Msimu IT Solutions',
+    date: 'June 2026',
     readTime: '5 min read',
     img: '/bahati.png',
     featured: false,
@@ -90,7 +90,7 @@ export default function Insights() {
 
   return (
     <div className="page">
-      {/* ===== HERO ===== */}
+      {/* ===== HERO with left-fade effect ===== */}
       <div className="page-hero page-hero-fade-left">
         <div className="page-hero-bg">
           <img src="/bahati.png" alt="Technology thinking" />
@@ -103,14 +103,14 @@ export default function Insights() {
             <span className="label-text">From Our Consultants</span>
           </div>
           <h2 className="title" data-reveal data-delay="1">
-            Ideas that <em>move</em>
+            Technology insights <em>for</em>
             <br />
-            the industry forward.
+            modern businesses.
           </h2>
           <p className="subtitle" data-reveal data-delay="2">
-            Expert perspectives on enterprise technology, cloud strategy, cybersecurity, data,
-            and digital transformation — written by the practitioners doing the work, here in
-            Tanzania.
+            Practical insights on software development, cybersecurity, IT infrastructure,
+            digital transformation, and technology solutions helping businesses grow in
+            Tanzania and East Africa.
           </p>
           <div className="blog-hero-cats" data-reveal data-delay="3">
             {categories.map((cat) => (
@@ -197,8 +197,8 @@ export default function Insights() {
             </div>
             <div className="nl-title">Get insights delivered to your inbox</div>
             <p className="nl-sub">
-              New articles every two weeks. No spam, no fluff — just actionable technology
-              intelligence for enterprise decision-makers in Tanzania and beyond.
+              Practical technology insights, digital trends, and solutions to help businesses
+              make smarter decisions and grow in the digital era.
             </p>
           </div>
           <div>
