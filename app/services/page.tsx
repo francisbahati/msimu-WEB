@@ -17,7 +17,7 @@ export default function ServicesPage() {
       id: 'custom-software',
       number: '01',
       icon: LuCode,
-      image: '/bahati.png',
+      image: '/keyboard.webp',
       title: 'Custom Software Development',
       description:
         'We design and deliver tailor‑made CRM, ERP, SaaS platforms, and mobile applications that fit your unique workflows. Every solution is built for speed, scalability, and long‑term reliability.',
@@ -32,7 +32,7 @@ export default function ServicesPage() {
       id: 'cybersecurity',
       number: '02',
       icon: LuShield,
-      image: '/bahati.png',
+      image: '/security awarenes.webp',
       title: 'Cybersecurity & Compliance',
       description:
         'Safeguard your business with our comprehensive security portfolio – from penetration testing and zero‑trust design to NDPR/GDPR compliance and around‑the‑clock threat monitoring.',
@@ -113,7 +113,7 @@ export default function ServicesPage() {
       {/* ===== HERO with left-fade effect ===== */}
       <div className="page-hero page-hero-fade-left">
         <div className="page-hero-bg">
-          <img src="/bahati.png" alt="Enterprise IT Services" />
+          <img src="/keyboard.webp" alt="Enterprise IT Services" />
           <div className="page-hero-vignette"></div>
         </div>
         <div className="page-hero-inner">
